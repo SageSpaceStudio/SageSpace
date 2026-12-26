@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SageSpace — Focus Room</title>
+    <link rel="stylesheet" href="focus-room.css">
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">SageSpace.</a>
+
+    <p class="menu-label">YOUR SPACE</p>
+
+    <nav>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="planner.html">My Planner</a>
+        <a class="nav-link" href="flashcards.html">Flashcards</a>
+        <a class="nav-link active" href="focus-room.html">Focus Room</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-link" href="study-tracker.html">Study Tracker</a>
+        <a class="nav-link" href="subject-progress.html">My Progress</a>
+        <a class="nav-link" href="notes.html">My Notes</a>
+        <a class="nav-link" href="weekly-goals.html">Weekly Goals</a>
+        <a class="nav-link" href="exam-centre.html">Exam Centre</a>
+    </nav>
+
+    <div class="sidebar-note">
+        <h3>One step at a time.</h3>
+        <p>You've got this. Keep going!</p>
+    </div>
+  </aside>
+
+    <main class="main-content">
+        <header class="page-header">
+            <p class="eyebrow">YOUR PERSONAL FOCUS SPACE</p>
+            <h1>Focus Room</h1>
+            <p>A little focus goes a long way. Make today count.</p>
+        </header>
+
+        <section class="focus-layout">
+
+            <div class="timer-card">
+                <p class="eyebrow">YOUR FOCUS SESSION</p>
+                <h2 id="mode-title">Time to focus</h2>
+
+                <div class="timer-circle">
+                    <span id="timer">25:00</span>
+                </div>
+
+                <div class="timer-modes">
+                    <button class="mode-button active"
+                            data-minutes="25"
+                            data-mode="focus">
+                        Focus
+                    </button>
+
+                    <button class="mode-button"
+                            data-minutes="5"
+                            data-mode="short">
+                        Short break
+                    </button>
+
+                    <button class="mode-button"
+                            data-minutes="15"
+                            data-mode="long">
+                        Long break
+                    </button>
+                </div>
+
+                <div class="timer-actions">
+                    <button id="start-button" class="primary-button">
+                        Start focusing
+                    </button>
+
+                    <button id="reset-button" class="secondary-button">
+                        Reset
+                    </button>
+                </div>
+
+                <p class="timer-message" id="timer-message">
+                    Small steps. Strong progress.
+                </p>
+            </div>
+
+            <div class="stats-column">
+
+                <div class="stat-card">
+                    <span class="stat-icon">🌱</span>
+                    <p>FOCUS SESSIONS TODAY</p>
+                    <h2 id="session-count">0</h2>
+                    <span>Every session counts.</span>
+                </div>
+
+                <div class="stat-card lavender-card">
+                    <span class="stat-icon">⏱️</span>
+                    <p>FOCUS TIME TODAY</p>
+                    <h2 id="focus-time">0 min</h2>
+                    <span>Time spent learning.</span>
+                </div>
+
+                <div class="tip-card">
+                    <p class="eyebrow">A LITTLE REMINDER</p>
+                    <h3>You don't have to do everything today.</h3>
+                    <p>Just give the next task your attention.</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="focus-room.js"></script>
+</body>
+</html>

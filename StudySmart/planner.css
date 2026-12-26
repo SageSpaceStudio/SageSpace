@@ -1,0 +1,374 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FBF8F0;
+    color: #244B3B;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 245px;
+    min-height: 100vh;
+    background: #FFFFFF;
+    color: #567B62;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 35px 22px;
+    border-right: 1px solid #EAEDE6;
+}
+
+.sidebar h2 {
+    font-size: 27px;
+    margin-bottom: 55px;
+    color: #567B62;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a {
+    color: #567B62;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 13px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover {
+    background: #F1F5EF;
+    color: #567B62;
+}
+
+.sidebar nav a.active {
+    background: #EAE4F7;
+    color: #567B62;
+    font-weight: 700;
+}
+
+.sidebar-note {
+    margin-top: 75px;
+    text-align: center;
+    line-height: 1.8;
+    color: #567B62;
+    font-style: italic;
+    background: #DCE9DC;
+    padding: 15px;
+    border-radius: 14px;
+}
+
+/* MAIN CONTENT */
+
+.planner-main {
+    margin-left: 245px;
+    padding: 45px;
+    max-width: 1600px;
+}
+
+.planner-header {
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #78947B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.planner-header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.planner-header p:last-child {
+    color: #718074;
+}
+
+/* DATE CARD */
+
+.planner-date-card {
+    background: linear-gradient(120deg, #DCE9DC, #EAE4F7);
+    border-radius: 22px;
+    padding: 25px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.planner-date-card p {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+    color: #567B62;
+    font-weight: bold;
+}
+
+.planner-date-card h2 {
+    font-size: 25px;
+}
+
+.planner-date-card span {
+    color: #567B62;
+    font-weight: 600;
+}
+
+/* PLANNER CARDS */
+
+.planner-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.planner-card {
+    background: #FFFFFF;
+    border: 1px solid #EEE9DE;
+    border-radius: 22px;
+    padding: 26px;
+    box-shadow: 0 5px 18px rgba(36, 75, 59, 0.05);
+}
+
+.planner-card h2 {
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.planner-card > p {
+    color: #879087;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.timetable-card,
+.task-card {
+    min-height: 300px;
+}
+
+.deadline-card {
+    margin-top: 22px;
+}
+
+/* EMPTY MESSAGES */
+
+.empty-message {
+    color: #9AA49A;
+    background: #F7F8F2;
+    padding: 18px;
+    border-radius: 13px;
+    font-size: 14px;
+}
+
+/* TASK FORM */
+
+#planner-task-form {
+    display: flex;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+#planner-task-input {
+    min-width: 0;
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #DCE5D9;
+    border-radius: 12px;
+    outline: none;
+    font-size: 14px;
+}
+
+#planner-task-input:focus {
+    border-color: #78947B;
+}
+
+#planner-task-form button {
+    background: #244B3B;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#planner-task-form button:hover {
+    background: #567B62;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    color: #879087;
+    margin-top: 45px;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        position: relative;
+        padding: 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 18px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sidebar-note {
+        display: none;
+    }
+
+    .planner-main {
+        margin-left: 0;
+        padding: 25px 18px;
+    }
+
+    .planner-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-date-card {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+}
+
+
+/* PLANNER FORMS */
+
+#timetable-form,
+#deadline-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#timetable-form input,
+#deadline-form input {
+    flex: 1;
+    min-width: 120px;
+    padding: 12px;
+    border: 1px solid #DCE5D9;
+    border-radius: 12px;
+    background: #FBF8F0;
+    color: #244B3B;
+    font-size: 14px;
+    outline: none;
+}
+
+#timetable-form input:focus,
+#deadline-form input:focus {
+    border-color: #78947B;
+}
+
+#timetable-form button,
+#deadline-form button {
+    background: #244B3B;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#timetable-form button:hover,
+#deadline-form button:hover {
+    background: #567B62;
+}
+
+/* SAVED ENTRIES */
+
+.planner-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: #F4F7F0;
+    border: 1px solid #E4EBDD;
+    border-radius: 14px;
+}
+
+.planner-item-details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.planner-item-details strong {
+    color: #244B3B;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.planner-item-details span {
+    color: #78907B;
+    font-size: 13px;
+}
+
+.delete-button {
+    background: #EAE4F7;
+    color: #69558D;
+    border: none;
+    border-radius: 9px;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.delete-button:hover {
+    background: #DCD0F0;
+}
+
+.planner-task-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    flex: 1;
+    color: #244B3B;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.planner-task-label input {
+    accent-color: #567B62;
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+.planner-task-label .completed {
+    text-decoration: line-through;
+    color: #9AA49A;
+}

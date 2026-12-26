@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SageSpace — Study Tracker</title>
+  <link rel="stylesheet" href="study-tracker.css">
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">SageSpace.</a>
+
+    <p class="menu-label">YOUR SPACE</p>
+
+    <nav>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="planner.html">My Planner</a>
+        <a class="nav-link" href="flashcards.html">Flashcards</a>
+        <a class="nav-link" href="focus-room.html">Focus Room</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-link active" href="study-tracker.html">Study Tracker</a>
+        <a class="nav-link" href="subject-progress.html">My Progress</a>
+        <a class="nav-link" href="notes.html">My Notes</a>
+        <a class="nav-link" href="weekly-goals.html">Weekly Goals</a>
+        <a class="nav-link" href="exam-centre.html">Exam Centre</a>
+    </nav>
+
+    <div class="sidebar-note">
+        <h3>One step at a time.</h3>
+        <p>You've got this. Keep going!</p>
+    </div>
+</aside>
+
+  <main class="main-content">
+    <header>
+      <p class="eyebrow">YOUR PRODUCTIVITY SPACE</p>
+      <h1>Study Session Tracker ⏱️</h1>
+      <p>Make every study session count.</p>
+    </header>
+
+    <section class="timer-card">
+      <p>YOUR STUDY SESSION</p>
+      <h2 id="timer">00:00:00</h2>
+      <label for="subject">What are you studying?</label>
+      <input id="subject" type="text" placeholder="e.g. Mathematics">
+
+      <div class="timer-buttons">
+        <button id="start-button">Start studying</button>
+        <button id="pause-button" disabled>Pause</button>
+        <button id="stop-button" disabled>Stop & Save</button>
+        <button id="reset-button">Reset</button>
+      </div>
+
+      <p id="timer-message">Ready when you are! 💚</p>
+    </section>
+
+    <section class="sessions-card">
+      <h2>Today's Study Sessions</h2>
+      <p id="total-time">Total study time: 0 minutes</p>
+      <div id="session-list"></div>
+    </section>
+  </main>
+
+  <script src="study-tracker.js"></script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #FBF8F0;
+  color: #244B3B;
+}
+
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background: #FFFFFF;
+  position: fixed;
+  left: 0;
+  top: 0;
+  padding: 30px 22px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #E8E9DF;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #244B3B;
+  text-decoration: none;
+  margin-bottom: 45px;
+}
+
+.menu-label,
+.eyebrow {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: #829184;
+}
+
+.menu-label {
+  margin-bottom: 18px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #657467;
+  padding: 13px;
+  border-radius: 11px;
+  font-size: 14px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: #E6EFE5;
+  color: #244B3B;
+  font-weight: bold;
+}
+
+.sidebar-note {
+  margin-top: auto;
+  background: #EAE4F7;
+  padding: 18px;
+  border-radius: 15px;
+  line-height: 1.6;
+}
+
+.sidebar-note h3 {
+  font-size: 14px;
+}
+
+.sidebar-note p {
+  font-size: 12px;
+  color: #756B8C;
+}
+
+.main-content {
+  margin-left: 250px;
+  padding: 45px;
+  max-width: 1500px;
+}
+
+.page-header {
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.page-header > p:last-child {
+  color: #829184;
+  font-size: 14px;
+}
+
+.goal-summary {
+  background: linear-gradient(120deg, #DCE9DC, #EAE4F7);
+  border-radius: 22px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.goal-summary p {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  color: #567B62;
+}
+
+.goal-summary h2 {
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.goal-summary span {
+  color: #657467;
+  font-size: 14px;
+}
+
+.summary-circle {
+  width: 85px;
+  height: 85px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 35px;
+}
+
+.goal-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 22px;
+}
+
+.goal-panel {
+  background: #FFFFFF;
+  padding: 27px;
+  border-radius: 20px;
+  border: 1px solid #E8E9DF;
+}
+
+.goal-panel h2 {
+  font-size: 20px;
+  margin-bottom: 9px;
+}
+
+.goal-panel > p {
+  color: #829184;
+  font-size: 13px;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+#goal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#goal-form label {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+#goal-form input {
+  padding: 13px;
+  border: 1px solid #DDE4D9;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 9px;
+  background: #FCFDFB;
+}
+
+#goal-form input:focus {
+  border-color: #789B7D;
+}
+
+#goal-form button {
+  background: #244B3B;
+  color: white;
+  border: none;
+  border-radius: 11px;
+  padding: 14px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#goal-form button:hover {
+  background: #567B62;
+}
+
+.empty-message {
+  color: #829184;
+  font-size: 14px;
+  padding: 20px 0;
+}
+
+footer {
+  text-align: center;
+  color: #829184;
+  font-size: 12px;
+  margin-top: 50px;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  .main-content {
+    margin-left: 200px;
+    padding: 28px;
+  }
+
+  .goal-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .sidebar-note {
+    display: none;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 22px;
+  }
+
+  .page-header h1 {
+    font-size: 25px;
+  }
+}
+
+/* WEEKLY GOAL CARDS */
+
+.weekly-goal-card {
+  background: #F8FAF5;
+  border: 1px solid #E4EBDD;
+  border-radius: 17px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+.weekly-goal-card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+
+.goal-count {
+  color: #829184;
+  font-size: 13px;
+  margin-bottom: 13px;
+}
+
+.individual-progress {
+  height: 9px;
+  background: #E7EDE4;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.individual-progress-fill {
+  height: 100%;
+  background: #789B7D;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.goal-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.goal-actions button {
+  border: none;
+  padding: 9px 13px;
+  border-radius: 9px;
+  cursor: pointer;
+  background: #DCE9DC;
+  color: #244B3B;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.goal-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.goal-actions .delete-goal {
+  background: #F2E8EF;
+  color: #895B73;
+}

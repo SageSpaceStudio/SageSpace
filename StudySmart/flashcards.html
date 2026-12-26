@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SageSpace — Flashcards</title>
+  <link rel="stylesheet" href="flashcards.css">
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <a href="index.html" class="logo">SageSpace.</a>
+
+    <p class="menu-label">YOUR SPACE</p>
+
+    <nav>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="planner.html">My Planner</a>
+        <a class="nav-link active" href="flashcards.html">Flashcards</a>
+        <a class="nav-link" href="focus-room.html">Focus Room</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-link" href="study-tracker.html">Study Tracker</a>
+        <a class="nav-link" href="subject-progress.html">My Progress</a>
+        <a class="nav-link" href="notes.html">My Notes</a>
+        <a class="nav-link" href="weekly-goals.html">Weekly Goals</a>
+        <a class="nav-link" href="exam-centre.html">Exam Centre</a>
+    </nav>
+
+    <div class="sidebar-note">
+        <h3>One step at a time.</h3>
+        <p>You've got this. Keep going!</p>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header>
+      <p class="eyebrow">YOUR LEARNING SPACE</p>
+      <h1>Flashcards ✨</h1>
+      <p>Revise smarter, remember longer!</p>
+    </header>
+
+    <section class="upload-banner">
+      <div>
+        <h2>Turn your notes into flashcards</h2>
+        <p>Upload your study material to get started.</p>
+      </div>
+      <button type="button" disabled>Upload material — coming soon</button>
+    </section>
+
+    <section class="create-section">
+      <h2>Create your own flashcards</h2>
+      <form id="card-form">
+        <input id="question" type="text"
+          placeholder="Enter your question..." maxlength="120" required>
+        <input id="answer" type="text"
+          placeholder="Enter the answer..." maxlength="120" required>
+        <button type="submit">+ Add Flashcard</button>
+      </form>
+    </section>
+
+    <section class="study-section">
+      <div class="section-heading">
+        <div>
+          <h2>My Flashcards</h2>
+          <p>Tap the card to reveal the answer.</p>
+        </div>
+        <button id="shuffle-button" type="button">⇄ Shuffle</button>
+      </div>
+
+      <div class="flashcard" id="flashcard" tabindex="0"
+        role="button" aria-label="Flashcard. Press to reveal answer">
+        <span id="card-label">QUESTION</span>
+        <h2 id="card-content">Your first flashcard awaits!</h2>
+        <p id="flip-hint">Tap to flip ↻</p>
+      </div>
+
+      <div class="card-controls">
+        <button id="previous-button" type="button">← Previous</button>
+        <span id="card-counter">0 / 0</span>
+        <button id="next-button" type="button">Next →</button>
+      </div>
+
+      <p id="empty-message">
+        Add your first question and answer above to begin!
+      </p>
+    </section>
+  </main>
+
+  <script src="flashcards.js"></script>
+</body>
+</html>

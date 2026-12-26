@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SageSpace — My Notes Library</title>
+    <link rel="stylesheet" href="notes.css">
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+    <a href="index.html" class="logo">SageSpace.</a>
+
+    <p class="menu-label">YOUR SPACE</p>
+
+    <nav>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="planner.html">My Planner</a>
+        <a class="nav-link" href="flashcards.html">Flashcards</a>
+        <a class="nav-link" href="focus-room.html">Focus Room</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-link" href="study-tracker.html">Study Tracker</a>
+        <a class="nav-link" href="subject-progress.html">My Progress</a>
+        <a class="nav-link active" href="notes.html">My Notes</a>
+        <a class="nav-link" href="weekly-goals.html">Weekly Goals</a>
+        <a class="nav-link" href="exam-centre.html">Exam Centre</a>
+    </nav>
+
+    <div class="sidebar-note">
+        <h3>One step at a time.</h3>
+        <p>You've got this. Keep going!</p>
+    </div>
+</aside>
+
+    <main class="notes-main">
+
+        <header class="notes-header">
+            <p class="eyebrow">YOUR PERSONAL LIBRARY</p>
+            <h1>My Notes Library 📚</h1>
+            <p>All your important learning, in one organised space.</p>
+        </header>
+
+        <section class="notes-summary">
+            <div>
+                <p>TOTAL NOTES</p>
+                <h2 id="total-notes">0</h2>
+            </div>
+
+            <div>
+                <p>SUBJECTS</p>
+                <h2 id="total-subjects">0</h2>
+            </div>
+        </section>
+
+        <section class="notes-section">
+
+            <div class="notes-heading">
+                <div>
+                    <h2>Your collection</h2>
+                    <p>Create, organise and revisit your notes.</p>
+                </div>
+            </div>
+
+            <input
+                type="text"
+                id="notes-search"
+                class="notes-search"
+                placeholder="🔍 Search your notes..."
+            >
+
+            <form id="note-form" class="note-form">
+
+                <input
+                    type="text"
+                    id="note-title"
+                    placeholder="Note title (e.g. Circles — Theorems)"
+                    maxlength="100"
+                    required
+                >
+
+                <select id="note-subject" required>
+                    <option value="">Choose a subject</option>
+                    <option>Mathematics</option>
+                    <option>Science</option>
+                    <option>History</option>
+                    <option>Geography</option>
+                    <option>English</option>
+                    <option>Other</option>
+                </select>
+
+                <textarea
+                    id="note-content"
+                    placeholder="Write your notes here..."
+                    rows="6"
+                    required
+                ></textarea>
+
+                <button type="submit">+ Save Note</button>
+
+            </form>
+
+            <div id="notes-list" class="notes-grid">
+                <p class="empty-message">Your saved notes will appear here.</p>
+            </div>
+
+        </section>
+
+        <footer>Made for students, one step at a time. 💚</footer>
+
+    </main>
+
+    <script src="notes.js"></script>
+
+</body>
+</html>

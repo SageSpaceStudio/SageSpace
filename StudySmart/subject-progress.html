@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SageSpace — Subject Progress</title>
+    <link rel="stylesheet" href="subject-progress.css">
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+
+<body>
+
+   <aside class="sidebar">
+    <a href="index.html" class="logo">SageSpace.</a>
+
+    <p class="menu-label">YOUR SPACE</p>
+
+    <nav>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="planner.html">My Planner</a>
+        <a class="nav-link" href="flashcards.html">Flashcards</a>
+        <a class="nav-link" href="focus-room.html">Focus Room</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-link" href="study-tracker.html">Study Tracker</a>
+        <a class="nav-link active" href="subject-progress.html">My Progress</a>
+        <a class="nav-link" href="notes.html">My Notes</a>
+        <a class="nav-link" href="weekly-goals.html">Weekly Goals</a>
+        <a class="nav-link" href="exam-centre.html">Exam Centre</a>
+    </nav>
+
+    <div class="sidebar-note">
+        <h3>One step at a time.</h3>
+        <p>You've got this. Keep going!</p>
+    </div>
+</aside>
+
+    <main class="progress-main">
+
+        <header class="progress-header">
+            <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+            <h1>Subject-wise Progress</h1>
+            <p>Every chapter you complete is progress worth celebrating.</p>
+        </header>
+
+        <section class="progress-summary">
+            <div>
+                <p>TOTAL SUBJECTS</p>
+                <h2 id="total-subjects">0</h2>
+            </div>
+
+            <div>
+                <p>CHAPTERS COMPLETED</p>
+                <h2 id="total-completed">0</h2>
+            </div>
+
+            <div>
+                <p>OVERALL PROGRESS</p>
+                <h2 id="overall-progress">0%</h2>
+            </div>
+        </section>
+
+        <section class="subjects-section">
+            <div class="section-heading">
+                <div>
+                    <h2>My Subjects</h2>
+                    <p>Track your learning, one chapter at a time.</p>
+                </div>
+            </div>
+
+            <form id="subject-form" class="subject-form">
+                <input
+                    type="text"
+                    id="subject-name"
+                    placeholder="Subject name (e.g. Mathematics)"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="chapter-target"
+                    placeholder="Total chapters"
+                    min="1"
+                    max="500"
+                    required
+                >
+
+                <button type="submit">+ Add Subject</button>
+            </form>
+
+            <div id="subject-list" class="subject-grid">
+                <p class="empty-message">
+                    Your subjects will appear here. Add your first subject!
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            Made for students, one step at a time. 💚
+        </footer>
+
+    </main>
+
+    <script src="subject-progress.js"></script>
+</body>
+</html>

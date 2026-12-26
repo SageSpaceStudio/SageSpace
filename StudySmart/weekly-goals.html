@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SageSpace — Weekly Goals</title>
+  <link rel="stylesheet" href="weekly-goals.css">
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">SageSpace.</a>
+
+    <p class="menu-label">YOUR SPACE</p>
+
+    <nav>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="planner.html">My Planner</a>
+        <a class="nav-link" href="flashcards.html">Flashcards</a>
+        <a class="nav-link" href="focus-room.html">Focus Room</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-link" href="study-tracker.html">Study Tracker</a>
+        <a class="nav-link" href="subject-progress.html">My Progress</a>
+        <a class="nav-link" href="notes.html">My Notes</a>
+        <a class="nav-link active" href="weekly-goals.html">Weekly Goals</a>
+        <a class="nav-link" href="exam-centre.html">Exam Centre</a>
+    </nav>
+
+    <div class="sidebar-note">
+        <h3>One step at a time.</h3>
+        <p>You've got this. Keep going!</p>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="page-header">
+      <p class="eyebrow">SMALL STEPS, BIG PROGRESS</p>
+      <h1>Weekly Study Goals 🌱</h1>
+      <p>Set your intentions. Celebrate every little win.</p>
+    </header>
+
+    <section class="goal-summary">
+      <div>
+        <p>YOUR WEEKLY PROGRESS</p>
+        <h2 id="goal-percentage">0%</h2>
+        <span id="goal-message">Your week starts with one small step.</span>
+      </div>
+
+      <div class="summary-circle">
+        <span>🌿</span>
+      </div>
+    </section>
+
+    <section class="goal-layout">
+
+      <article class="goal-panel">
+        <h2>Create a weekly goal</h2>
+        <p>Choose something you'd like to achieve this week.</p>
+
+        <form id="goal-form">
+
+          <label for="goal-title">Your goal</label>
+          <input
+            type="text"
+            id="goal-title"
+            placeholder="e.g. Complete 3 Maths chapters"
+            maxlength="100"
+            required
+          >
+
+          <label for="goal-target">Weekly target</label>
+          <input
+            type="number"
+            id="goal-target"
+            min="1"
+            max="100"
+            placeholder="e.g. 3"
+            required
+          >
+
+          <button type="submit">+ Add weekly goal</button>
+
+        </form>
+      </article>
+
+      <article class="goal-panel goals-list-panel">
+        <h2>My weekly goals</h2>
+        <p>Every completed step brings you closer.</p>
+
+        <div id="goals-list">
+          <p class="empty-message">Your weekly goals will appear here.</p>
+        </div>
+      </article>
+
+    </section>
+
+    <footer>Made for students, one step at a time. 💚</footer>
+
+  </main>
+
+  <script src="weekly-goals.js"></script>
+</body>
+</html>

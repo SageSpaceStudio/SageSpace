@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SageSpace — Exam Centre</title>
+    <link rel="stylesheet" href="exam-centre.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+    <a href="index.html" class="logo">SageSpace.</a>
+
+    <p class="menu-label">YOUR SPACE</p>
+
+    <nav>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="planner.html">My Planner</a>
+        <a class="nav-link" href="flashcards.html">Flashcards</a>
+        <a class="nav-link" href="focus-room.html">Focus Room</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-link" href="study-tracker.html">Study Tracker</a>
+        <a class="nav-link" href="subject-progress.html">My Progress</a>
+        <a class="nav-link" href="notes.html">My Notes</a>
+        <a class="nav-link" href="weekly-goals.html">Weekly Goals</a>
+        <a class="nav-link active" href="exam-centre.html">Exam Centre</a>
+    </nav>
+
+    <div class="sidebar-note">
+        <h3>One step at a time.</h3>
+        <p>You've got this. Keep going!</p>
+    </div>
+
+</aside>
+
+    <main class="main-content">
+
+        <header class="page-header">
+            <div>
+                <span class="eyebrow">YOUR EXAM PREPARATION SPACE</span>
+                <h1>Exam Centre</h1>
+                <p>Prepare at your own pace. Every little step counts.</p>
+            </div>
+        </header>
+
+        <section class="welcome-card">
+            <div>
+                <span class="eyebrow">YOU'VE GOT THIS</span>
+                <h2>One chapter at a time.</h2>
+                <p>
+                    You don't need to know everything today.
+                    Just focus on the next small step.
+                </p>
+            </div>
+            <div class="welcome-icon">✦</div>
+        </section>
+
+        <section class="exam-grid">
+
+            <article class="exam-card countdown-card">
+                <span class="card-label">EXAM COUNTDOWN</span>
+                <h2>When is your exam?</h2>
+
+                <label for="examDate">Choose your exam date</label>
+                <input type="date" id="examDate">
+
+                <div class="countdown-display">
+                    <strong id="daysLeft">—</strong>
+                    <span id="countdownText">days remaining</span>
+                </div>
+            </article>
+
+            <article class="exam-card progress-card">
+                <span class="card-label">REVISION PROGRESS</span>
+                <h2>Your preparation</h2>
+
+                <div class="progress-number">
+                    <strong id="progressPercent">0%</strong>
+                    <span>completed</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <p id="progressMessage">
+                    Start with one topic. You've got this!
+                </p>
+            </article>
+
+        </section>
+
+        <section class="revision-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR REVISION CHECKLIST</span>
+                    <h2>Topics to revise</h2>
+                </div>
+            </div>
+
+            <div class="add-topic">
+                <input
+                    type="text"
+                    id="topicInput"
+                    placeholder="Add a subject or chapter..."
+                >
+                <button id="addTopicBtn">Add topic +</button>
+            </div>
+
+            <div class="topic-list" id="topicList">
+                <p class="empty-message">
+                    Add your subjects and chapters to begin.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="tips-card">
+            <span class="eyebrow">A LITTLE REMINDER</span>
+            <h2>Study smart, not scared.</h2>
+            <p>
+                Take breaks, ask questions when you're stuck,
+                and remember that your worth isn't defined by
+                an exam result.
+            </p>
+        </section>
+
+        <footer class="page-footer">
+            Made for students, one step at a time. 💚
+        </footer>
+
+    </main>
+
+    <script src="exam-centre.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SageSpace — My Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">SageSpace.</a>
+    <p class="menu-label">YOUR SPACE</p>
+    <nav>
+      <a class="nav-link active" href="dashboard.html">Dashboard</a>
+      <a class="nav-link" href="planner.html">My Planner</a>
+      <a class="nav-link" href="flashcards.html">Flashcards</a>
+      <a class="nav-link" href="focus-room.html">Focus Room</a>
+      <a class="nav-link" href="resources.html">Resources</a>
+      <a class="nav-link" href="study-tracker.html">Study Tracker</a>
+      <a class="nav-link" href="subject-progress.html">My Progress</a>
+      <a class="nav-link" href="notes.html">My Notes</a>
+      <a class="nav-link" href="weekly-goals.html">Weekly Goals</a>
+      <a class="nav-link" href="exam-centre.html">Exam Centre</a>
+    </nav>
+    <div class="sidebar-note">
+      <h3>One step at a time.</h3>
+      <p>You've got this. Keep going!</p>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">YOUR LEARNING SPACE</p>
+        <h1>Welcome back! 🌿</h1>
+        <p class="subtitle">Let's make today count, at your own pace.</p>
+      </div>
+      <div class="profile">
+        <div class="avatar">S</div>
+        <div><strong>Student</strong><br><span>Class 9</span></div>
+      </div>
+    </header>
+
+    <section class="overview">
+      <div class="section-heading">
+        <h2>Your overview</h2>
+        <span class="today-tag">Today's snapshot</span>
+      </div>
+
+      <div class="overview-grid">
+        <article class="stat-card">
+          <span class="stat-icon">📚</span>
+          <h3>0</h3>
+          <p>Study sessions</p>
+        </article>
+
+        <article class="stat-card lavender-card">
+          <span class="stat-icon">🎯</span>
+          <h3>0</h3>
+          <p>Tasks completed</p>
+        </article>
+
+        <article class="stat-card blue-stat">
+          <span class="stat-icon">⏱️</span>
+          <h3>0 min</h3>
+          <p>Focus time</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="middle-grid">
+
+      <article class="panel">
+        <div class="section-heading">
+          <h2>Today's planner</h2>
+          <span>View all →</span>
+        </div>
+
+        <div class="schedule-item">
+          <span class="time">9:00 AM</span>
+          <div><h4>Mathematics</h4><p>Practice and revision</p></div>
+          <span class="task-dot green-dot"></span>
+        </div>
+
+        <div class="schedule-item">
+          <span class="time">1:00 PM</span>
+          <div><h4>History</h4><p>Chapter revision</p></div>
+          <span class="task-dot purple-dot"></span>
+        </div>
+
+        <div class="schedule-item">
+          <span class="time">3:30 PM</span>
+          <div><h4>Physics</h4><p>Concept practice</p></div>
+          <span class="task-dot blue-dot"></span>
+        </div>
+      </article>
+
+      <article class="buddy-panel" id="ai-buddy">
+        <div class="buddy-icon">✦</div>
+        <p class="eyebrow">YOUR AI COMPANION</p>
+        <h2>Meet your Study Buddy</h2>
+        <p>Need help with a difficult concept, a study plan, or just a little encouragement? I'm here.</p>
+
+        <div class="buddy-actions">
+          <button class="primary-button" type="button"
+            onclick="document.getElementById('buddy-chat').scrollIntoView({behavior:'smooth'})">
+            Talk to your buddy →
+          </button>
+        </div>
+
+        <div class="buddy-chat" id="buddy-chat">
+          <div class="buddy-chat-header">
+            <strong>SageSpace AI Buddy</strong>
+            <span>Learning companion</span>
+          </div>
+
+          <div class="buddy-modes">
+            <button type="button" class="buddy-mode active" data-mode="study">📚 Study Help</button>
+            <button type="button" class="buddy-mode" data-mode="support">💚 Mental Support</button>
+          </div>
+
+          <div class="buddy-messages" id="buddy-messages">
+            <div class="buddy-message">
+              Hey! What would you like help with today? 😊
+            </div>
+          </div>
+
+          <form id="buddy-chat-form" class="buddy-input-form">
+            <input
+              type="text"
+              id="buddy-input"
+              placeholder="Ask me anything..."
+              maxlength="1000"
+              required
+            >
+            <button type="submit">Send</button>
+          </form>
+
+          <p class="buddy-disclaimer">
+            SageSpace is a learning and wellbeing companion, not a replacement
+            for professional or emergency support.
+          </p>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="bottom-grid">
+
+      <article class="panel">
+        <div class="section-heading">
+          <h2>Upcoming tasks</h2>
+          <span>Stay organised</span>
+        </div>
+
+        <form id="add-task-form" class="add-task-form">
+          <input
+            type="text"
+            id="new-task-input"
+            placeholder="Add a task..."
+            maxlength="100"
+            required
+          >
+          <button type="submit">+ Add</button>
+        </form>
+
+        <div id="task-list">
+          <label class="task-row">
+            <input type="checkbox">
+            Revise today's Maths concepts
+          </label>
+
+          <label class="task-row">
+            <input type="checkbox">
+            Complete History notes
+          </label>
+
+          <label class="task-row">
+            <input type="checkbox">
+            Practise Physics questions
+          </label>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h2>Your progress</h2>
+
+        <div class="progress-message">
+          <span>🌱</span>
+          <div>
+            <h3>Every little step counts.</h3>
+            <p>Your progress will appear here as you study.</p>
+          </div>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress-fill"></div>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="quick-section">
+      <h2>Quick access</h2>
+
+      <div class="quick-grid">
+
+        <a href="planner.html" class="quick-card">
+          <span>🗓️</span>
+          <h3>My Planner</h3>
+          <p>Organise your day</p>
+        </a>
+
+        <a href="flashcards.html" class="quick-card">
+          <span>🧠</span>
+          <h3>Flashcards</h3>
+          <p>Learn and remember</p>
+        </a>
+
+        <a href="focus-room.html" class="quick-card">
+          <span>⌛</span>
+          <h3>Focus Room</h3>
+          <p>Find your focus</p>
+        </a>
+
+        <a href="study-tracker.html" class="quick-card">
+          <span>⏱️</span>
+          <h3>Study Tracker</h3>
+          <p>Track your study time</p>
+        </a>
+
+        <a href="subject-progress.html" class="quick-card">
+          <span>📈</span>
+          <h3>My Progress</h3>
+          <p>Track your chapters</p>
+        </a>
+
+        <a href="notes.html" class="quick-card">
+          <span>📝</span>
+          <h3>My Notes</h3>
+          <p>Keep your notes organised</p>
+        </a>
+
+        <a href="resources.html" class="quick-card">
+          <span>📚</span>
+          <h3>Study Resources</h3>
+          <p>Explore learning materials</p>
+        </a>
+
+        <a href="weekly-goals.html" class="quick-card">
+          <span>🎯</span>
+          <h3>Weekly Goals</h3>
+          <p>Stay on track this week</p>
+        </a>
+
+        <a href="exam-centre.html" class="quick-card">
+          <span>🧠</span>
+          <h3>Exam Centre</h3>
+          <p>Prepare for your exams</p>
+        </a>
+
+      </div>
+    </section>
+
+    <footer>Made for students, one step at a time. 💚</footer>
+
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

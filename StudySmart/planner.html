@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SageSpace — My Planner</title>
+    <link rel="stylesheet" href="planner.css">
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">SageSpace.</a>
+
+    <p class="menu-label">YOUR SPACE</p>
+
+    <nav>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link active" href="planner.html">My Planner</a>
+        <a class="nav-link" href="flashcards.html">Flashcards</a>
+        <a class="nav-link" href="focus-room.html">Focus Room</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-link" href="study-tracker.html">Study Tracker</a>
+        <a class="nav-link" href="subject-progress.html">My Progress</a>
+        <a class="nav-link" href="notes.html">My Notes</a>
+        <a class="nav-link" href="weekly-goals.html">Weekly Goals</a>
+        <a class="nav-link" href="exam-centre.html">Exam Centre</a>
+    </nav>
+
+    <div class="sidebar-note">
+        <h3>One step at a time.</h3>
+        <p>You've got this. Keep going!</p>
+    </div>
+  </aside>
+
+    <main class="planner-main">
+
+        <header class="planner-header">
+            <div>
+                <p class="eyebrow">PLAN YOUR DAY</p>
+                <h1>My Planner</h1>
+                <p>Make time for what matters. 🌿</p>
+            </div>
+        </header>
+
+        <section class="planner-date-card">
+            <div>
+                <p>TODAY'S DATE</p>
+                <h2 id="current-date">Loading...</h2>
+            </div>
+            <span>✨ One step at a time</span>
+        </section>
+
+        <section class="planner-grid">
+
+            <div class="planner-card timetable-card">
+                <h2>Today's Timetable</h2>
+                <p>Your day, organised your way.</p>
+
+                <form id="timetable-form">
+                    <input type="text" id="schedule-subject"
+                        placeholder="Subject or activity" required>
+                    <input type="time" id="schedule-time" required>
+                    <button type="submit">+ Add</button>
+                </form>
+
+                <div id="timetable-list">
+                    <p class="empty-message">
+                        Your timetable will appear here.
+                    </p>
+                </div>
+            </div>
+
+            <div class="planner-card task-card">
+                <h2>My Tasks</h2>
+                <p>Small steps add up to big progress.</p>
+
+                <form id="planner-task-form">
+                    <input
+                        type="text"
+                        id="planner-task-input"
+                        placeholder="What do you need to do?"
+                        required
+                    >
+                    <button type="submit">+ Add Task</button>
+                </form>
+
+                <div id="planner-task-list">
+                    <p class="empty-message">
+                        Your tasks will appear here.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="planner-card deadline-card">
+            <h2>Upcoming Deadlines</h2>
+            <p>Keep track of what's coming up.</p>
+
+            <form id="deadline-form">
+                <input type="text" id="deadline-name"
+                    placeholder="Assignment or exam name" required>
+                <input type="date" id="deadline-date" required>
+                <button type="submit">+ Add Deadline</button>
+            </form>
+
+            <div id="deadline-list">
+                <p class="empty-message">
+                    No deadlines added yet.
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            Made for students, one step at a time. 💚
+        </footer>
+
+    </main>
+
+    <script src="planner.js"></script>
+</body>
+</html>

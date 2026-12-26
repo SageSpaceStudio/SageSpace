@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SageSpace — Study Resources</title>
+    <link rel="stylesheet" href="resources.css">
+    <link rel="stylesheet" href="sidebar.css">
+
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">SageSpace.</a>
+
+    <p class="menu-label">YOUR SPACE</p>
+
+    <nav>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="planner.html">My Planner</a>
+        <a class="nav-link" href="flashcards.html">Flashcards</a>
+        <a class="nav-link" href="focus-room.html">Focus Room</a>
+        <a class="nav-link active" href="resources.html">Resources</a>
+        <a class="nav-link" href="study-tracker.html">Study Tracker</a>
+        <a class="nav-link" href="subject-progress.html">My Progress</a>
+        <a class="nav-link" href="notes.html">My Notes</a>
+        <a class="nav-link" href="weekly-goals.html">Weekly Goals</a>
+        <a class="nav-link" href="exam-centre.html">Exam Centre</a>
+    </nav>
+
+    <div class="sidebar-note">
+        <h3>One step at a time.</h3>
+        <p>You've got this. Keep going!</p>
+    </div>
+</aside>
+
+    <main class="main-content">
+
+        <header class="page-header">
+            <p class="eyebrow">YOUR LEARNING LIBRARY</p>
+            <h1>Study Resources</h1>
+            <p>All your helpful learning materials, in one place.</p>
+        </header>
+
+        <section class="resource-summary">
+            <div>
+                <p>TOTAL RESOURCES</p>
+                <h2 id="total-resources">0</h2>
+            </div>
+            <div>
+                <p>SUBJECTS COVERED</p>
+                <h2 id="total-subjects">0</h2>
+            </div>
+        </section>
+
+        <section class="resource-form-card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">BUILD YOUR LIBRARY</p>
+                    <h2>Add a new resource</h2>
+                </div>
+                <span class="heading-icon">✦</span>
+            </div>
+
+            <form id="resource-form">
+                <div class="form-group">
+                    <label for="resource-title">Resource title</label>
+                    <input
+                        type="text"
+                        id="resource-title"
+                        placeholder="e.g. Introduction to Algebra"
+                        required
+                    >
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="resource-subject">Subject</label>
+                        <select id="resource-subject" required>
+                            <option value="">Choose a subject</option>
+                            <option>Mathematics</option>
+                            <option>Science</option>
+                            <option>History</option>
+                            <option>Geography</option>
+                            <option>English</option>
+                            <option>Computer Science</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="resource-type">Resource type</label>
+                        <select id="resource-type" required>
+                            <option value="">Choose a type</option>
+                            <option>Video</option>
+                            <option>Website</option>
+                            <option>PDF / Document</option>
+                            <option>Practice Questions</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="resource-link">Resource link</label>
+                    <input
+                        type="url"
+                        id="resource-link"
+                        placeholder="https://example.com"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="resource-description">Short description</label>
+                    <textarea
+                        id="resource-description"
+                        placeholder="What will students learn from this resource?"
+                        rows="3"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="primary-button">
+                    + Add to library
+                </button>
+            </form>
+        </section>
+
+        <section class="library-section">
+            <div class="library-heading">
+                <div>
+                    <p class="eyebrow">YOUR COLLECTION</p>
+                    <h2>Saved resources</h2>
+                </div>
+
+                <select id="subject-filter">
+                    <option value="all">All subjects</option>
+                    <option>Mathematics</option>
+                    <option>Science</option>
+                    <option>History</option>
+                    <option>Geography</option>
+                    <option>English</option>
+                    <option>Computer Science</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <input
+                type="search"
+                id="resource-search"
+                placeholder="Search your resources..."
+            >
+
+            <div id="resources-list" class="resources-grid">
+                <div class="empty-state">
+                    <span>📚</span>
+                    <h3>Your library is waiting!</h3>
+                    <p>Add your first learning resource above.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            Made for students, one step at a time. 💚
+        </footer>
+
+    </main>
+
+    <script src="resources.js"></script>
+</body>
+</html>

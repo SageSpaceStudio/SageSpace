@@ -1,0 +1,204 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  background: #FBF8F0;
+  color: #244B3B;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar {
+  width: 245px;
+  min-height: 100vh;
+  background: #244B3B;
+  color: white;
+  padding: 30px 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h1 {
+  font-size: 23px;
+  margin-bottom: 45px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar nav a {
+  color: #E5EFE6;
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 12px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: #DCE9DC;
+  color: #244B3B;
+}
+
+.sidebar-note {
+  margin-top: auto;
+  line-height: 1.8;
+  color: #DCE9DC;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 245px;
+  padding: 55px;
+  max-width: 1100px;
+  min-width: 0;
+}
+
+.eyebrow {
+  color: #66866D;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+header h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+header > p:last-child {
+  color: #718078;
+}
+
+.timer-card,
+.sessions-card {
+  background: white;
+  border-radius: 22px;
+  padding: 32px;
+  margin-top: 30px;
+  box-shadow: 0 8px 28px rgba(36, 75, 59, 0.06);
+}
+
+.timer-card {
+  text-align: center;
+  background: linear-gradient(135deg, #E5F0E5, #EEE9F8);
+}
+
+.timer-card > p:first-child {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+#timer {
+  font-size: 64px;
+  margin: 20px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-card label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+#subject {
+  width: min(100%, 350px);
+  padding: 14px;
+  border: 1px solid #DCE5DC;
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 13px 20px;
+  background: #244B3B;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+#reset-button {
+  background: #718078;
+}
+
+#timer-message {
+  margin-top: 20px;
+  color: #567B62;
+}
+
+.sessions-card h2 {
+  margin-bottom: 12px;
+}
+
+#total-time {
+  color: #66866D;
+  margin-bottom: 20px;
+}
+
+.session-item {
+  padding: 15px;
+  border-radius: 12px;
+  background: #F1F5EF;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+@media (max-width: 750px) {
+  body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar h1 {
+    margin-bottom: 20px;
+  }
+
+  .sidebar-note {
+    margin-top: 20px;
+  }
+
+  .main-content {
+  margin-left: 0;
+  padding: 25px 18px;
+  max-width: 100%;
+}
+
+  #timer {
+    font-size: 44px;
+  }
+}
+
